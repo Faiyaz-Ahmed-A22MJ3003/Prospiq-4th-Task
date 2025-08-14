@@ -1,0 +1,22 @@
+
+.app {
+  display: flex;
+}
+
+.main-container {
+  flex: 1;
+  margin-left: 220px;
+}
+
+@media (max-width: 768px) {
+  .main-container {
+    margin-left: 200px;
+  }
+}
+/* Push the main container to the right so it doesn't overlap sidebar */
+.main-container {
+  margin-left: 220px; /* same width as .sidebar */
+  padding: 20px;
+  background-color: #f8f9fa; /* optional */
+  min-height: 100vh;
+}
