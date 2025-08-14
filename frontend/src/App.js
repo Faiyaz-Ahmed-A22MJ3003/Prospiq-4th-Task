@@ -18,90 +18,88 @@ import './App.css';
 function App() {
   return (
     <AuthProvider>
-      <Router>
-        <div className="app">
-          <Sidebar />
-          <div className="main-container">
-            <Topbar />
-            <Routes>
-              <Route path="/login" element={<LoginPage />} />
+      <div className="app">
+        <Sidebar />
+        <div className="main-container">
+          <Topbar />
+          <Routes>
+            <Route path="/login" element={<LoginPage />} />
 
-              <Route
-                path="/"
-                element={
-                  <PrivateRoute>
-                    <Dashboard />
-                  </PrivateRoute>
-                }
-              />
-              <Route
-                path="/ui-elements"
-                element={
-                  <PrivateRoute>
-                    <UIElements />
-                  </PrivateRoute>
-                }
-              />
-              <Route
-                path="/form-elements"
-                element={
-                  <PrivateRoute>
-                    <FormElements />
-                  </PrivateRoute>
-                }
-              />
-              <Route
-                path="/charts"
-                element={
-                  <PrivateRoute>
-                    <ChartsPage />
-                  </PrivateRoute>
-                }
-              />
-              <Route
-                path="/tables"
-                element={
-                  <PrivateRoute>
-                    <TablesPage />
-                  </PrivateRoute>
-                }
-              />
-              <Route
-                path="/icons"
-                element={
-                  <PrivateRoute>
-                    <IconsPage />
-                  </PrivateRoute>
-                }
-              />
-              <Route
-                path="/user-pages"
-                element={
-                  <PrivateRoute>
-                    <UserPages />
-                  </PrivateRoute>
-                }
-              />
-              <Route
-                path="/error-pages"
-                element={
-                  <PrivateRoute>
-                    <ErrorPages />
-                  </PrivateRoute>
-                }
-              />
-              <Route
-                path="/docs"
-                element={
-                  <PrivateRoute>
-                    <DocsPage />
-                  </PrivateRoute>
-                }
-              />
-            </Routes>
-          </div>
+            <Route
+              path="/"
+              element={
+                <PrivateRoute>
+                  <Dashboard />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/ui-elements"
+              element={
+                <PrivateRoute>
+                  <UIElements />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/form-elements"
+              element={
+                <PrivateRoute>
+                  <FormElements />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/charts"
+              element={
+                <PrivateRoute>
+                  <ChartsPage />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/tables"
+              element={
+                <PrivateRoute>
+                  <TablesPage />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/icons"
+              element={
+                <PrivateRoute>
+                  <IconsPage />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/user-pages"
+              element={
+                <PrivateRoute>
+                  <UserPages />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/error-pages"
+              element={
+                <PrivateRoute>
+                  <ErrorPages />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/docs"
+              element={
+                <PrivateRoute>
+                  <DocsPage />
+                </PrivateRoute>
+              }
+            />
+          </Routes>
         </div>
-      </Router>
+      </div>
     </AuthProvider>
   );
 }
